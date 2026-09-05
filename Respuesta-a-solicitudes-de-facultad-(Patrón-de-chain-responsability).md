@@ -1,6 +1,6 @@
 ## Integrantes
 Isabella Nossa Orjuela - 20251020097
-Juan Felipe Cerón - ...
+Juan Felipe Cerón - 20251020095
 
 ## Diagrama UML
 
